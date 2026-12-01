@@ -178,6 +178,6 @@ https://customer-churn-prediction-project-24b6pvnqzaknqmeydwchj5.streamlit.app/
 
 ## Author
 
-Harpreet
+Harpreet Singh
 
 
