@@ -174,10 +174,10 @@ customer-churn-prediction/
 
 ## Live Demo
 
-Add your deployed application URL here.
+https://customer-churn-prediction-project-24b6pvnqzaknqmeydwchj5.streamlit.app/
 
 ## Author
 
 Harpreet
 
-Add your GitHub profile link here.
+
