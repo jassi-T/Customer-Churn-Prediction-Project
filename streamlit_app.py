@@ -124,17 +124,18 @@ h4 {
 /* Input fields */
 .stTextInput input,
 .stNumberInput input,
-.stSelectbox div[data-baseweb="select"] {
+/* Match dropdown text size with number inputs */
+[data-testid="stSelectbox"] [data-baseweb="select"] {
     font-size: 22px !important;
 }
 
-.stSelectbox div[data-baseweb="select"] * {
-    font-size: 21px !important;
+[data-testid="stSelectbox"] [data-baseweb="select"] * {
+    font-size: 22px !important;
 }
 
 /* Dropdown options */
-[data-baseweb="popover"] li {
-    font-size: 30px !important;
+[data-baseweb="popover"] * {
+    font-size: 19px !important;
 }
 
 /* Captions */
