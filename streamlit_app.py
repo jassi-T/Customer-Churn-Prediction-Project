@@ -124,8 +124,17 @@ h4 {
 /* Input fields */
 .stTextInput input,
 .stNumberInput input,
-.stSelectbox div {
-    font-size: 20px !important;
+.stSelectbox div[data-baseweb="select"] {
+    font-size: 19px !important;
+}
+
+.stSelectbox div[data-baseweb="select"] * {
+    font-size: 19px !important;
+}
+
+/* Dropdown options */
+[data-baseweb="popover"] li {
+    font-size: 19px !important;
 }
 
 /* Captions */
