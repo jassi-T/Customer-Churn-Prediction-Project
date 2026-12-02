@@ -143,6 +143,28 @@ h4 {
 [data-testid="stCaptionContainer"] {
     font-size: 16px !important;
 }
+/* Contract and Internet Type selected text */
+div[data-baseweb="select"] > div {
+    font-size: 22px !important;
+}
+
+div[data-baseweb="select"] div {
+    font-size: 22px !important;
+}
+
+div[data-baseweb="select"] span {
+    font-size: 22px !important;
+}
+
+/* Dropdown menu options */
+div[data-baseweb="popover"] div {
+    font-size: 19px !important;
+}
+
+/* Dropdown input height */
+div[data-baseweb="select"] {
+    min-height: 50px !important;
+}
 
 </style>
 """, unsafe_allow_html=True)
