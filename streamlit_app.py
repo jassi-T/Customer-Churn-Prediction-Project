@@ -134,7 +134,7 @@ h4 {
 
 /* Dropdown options */
 [data-baseweb="popover"] li {
-    font-size: 21px !important;
+    font-size: 30px !important;
 }
 
 /* Captions */
