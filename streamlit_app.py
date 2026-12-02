@@ -70,18 +70,18 @@ h3 {
 
 /* Subheadings */
 h4 {
-    font-size: 19px !important;
+    font-size: 22px !important;
 }
 
 /* Normal text */
 .stApp p,
 .stApp li {
-    font-size: 15px;
+    font-size: 18px;
 }
 
 /* Labels */
 .stApp label {
-    font-size: 15px !important;
+    font-size: 20px !important;
 }
 
 /* Metric cards */
@@ -94,7 +94,7 @@ h4 {
 }
 
 [data-testid="stMetricLabel"] {
-    font-size: 15px !important;
+    font-size: 20px !important;
 }
 
 [data-testid="stMetricValue"] {
@@ -104,7 +104,7 @@ h4 {
 
 /* Buttons */
 .stButton button {
-    font-size: 16px !important;
+    font-size: 19px !important;
     font-weight: 600;
     border-radius: 10px;
     padding: 10px 18px;
@@ -112,26 +112,26 @@ h4 {
 
 /* Tabs */
 .stTabs [data-baseweb="tab"] {
-    font-size: 15px !important;
+    font-size: 20px !important;
     font-weight: 600;
 }
 
 /* Dataframes */
 [data-testid="stDataFrame"] {
-    font-size: 14px !important;
+    font-size: 17px !important;
 }
 
 /* Input fields */
 .stTextInput input,
 .stNumberInput input,
 .stSelectbox div {
-    font-size: 15px !important;
+    font-size: 20px !important;
 }
 
 /* Captions */
 .stCaption,
 [data-testid="stCaptionContainer"] {
-    font-size: 13px !important;
+    font-size: 16px !important;
 }
 
 </style>
