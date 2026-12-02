@@ -11,26 +11,131 @@ st.set_page_config(page_title="Customer Churn AI", page_icon="📊", layout="wid
 
 st.markdown("""
 <style>
-.stApp {background: #f5f7fb; color: #172033;}
-[data-testid="stSidebar"] {background: #101827;}
-[data-testid="stSidebar"] * {color: white !important;}
-.block-container {padding-top: 2rem; max-width: 1450px;}
-.metric-card {background:white; padding:18px 20px; border-radius:14px;
- box-shadow:0 3px 14px rgba(20,35,60,.07); border:1px solid #e8edf5;}
-.hero {background:linear-gradient(115deg,#101827,#263d60); color:white;
- padding:26px 30px; border-radius:18px; margin-bottom:22px;}
-.hero p {color:#d8e2f1; margin-bottom:0;}
-h1,h2,h3 {color:#172033;}
+
+/* Main background */
+.stApp {
+    background: #f5f7fb;
+    color: #172033;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: #101827;
+}
+
+[data-testid="stSidebar"] * {
+    color: white !important;
+    font-size: 15px !important;
+}
+
+/* Main container */
+.block-container {
+    padding-top: 2rem;
+    max-width: 1450px;
+}
+
+/* Hero section */
+.hero {
+    background: linear-gradient(115deg, #101827, #263d60);
+    color: white;
+    padding: 26px 30px;
+    border-radius: 18px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    color: white !important;
+    font-size: 34px !important;
+    font-weight: 700 !important;
+}
+
+.hero p {
+    color: #d8e2f1;
+    font-size: 16px !important;
+    margin-bottom: 0;
+}
+
+/* Main headings */
+h1 {
+    font-size: 32px !important;
+}
+
+h2 {
+    font-size: 27px !important;
+}
+
+h3 {
+    font-size: 23px !important;
+}
+
+/* Subheadings */
+h4 {
+    font-size: 19px !important;
+}
+
+/* Normal text */
+.stApp p,
+.stApp li {
+    font-size: 15px;
+}
+
+/* Labels */
+.stApp label {
+    font-size: 15px !important;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background: white;
+    padding: 18px 20px;
+    border-radius: 14px;
+    border: 1px solid #e8edf5;
+    box-shadow: 0 3px 14px rgba(20,35,60,.07);
+}
+
+[data-testid="stMetricLabel"] {
+    font-size: 15px !important;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 30px !important;
+    font-weight: 700 !important;
+}
+
+/* Buttons */
+.stButton button {
+    font-size: 16px !important;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 10px 18px;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab"] {
+    font-size: 15px !important;
+    font-weight: 600;
+}
+
+/* Dataframes */
+[data-testid="stDataFrame"] {
+    font-size: 14px !important;
+}
+
+/* Input fields */
+.stTextInput input,
+.stNumberInput input,
+.stSelectbox div {
+    font-size: 15px !important;
+}
+
+/* Captions */
+.stCaption,
+[data-testid="stCaptionContainer"] {
+    font-size: 13px !important;
+}
+
 </style>
 """, unsafe_allow_html=True)
-
-st.markdown("""
-<div class="hero">
-<h1 style="color:white;margin:0;">📊 Customer Churn Intelligence</h1>
-<p>Explore customer behaviour, train a Random Forest model, and predict churn risk.</p>
-</div>
-""", unsafe_allow_html=True)
-
 with st.sidebar:
     st.title("⚙️ Control Panel")
     st.caption("Required columns: age, tenure_months, contract, monthly_charges, support_calls, internet_type, churn")
