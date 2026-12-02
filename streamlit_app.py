@@ -120,50 +120,34 @@ h4 {
 [data-testid="stDataFrame"] {
     font-size: 17px !important;
 }
+/* Number input fields */
+.stNumberInput input {
+    font-size: 22px !important;
+    font-weight: 400 !important;
+}
 
-/* Input fields */
-.stTextInput input,
-.stNumberInput input,
-/* Match dropdown text size with number inputs */
-[data-testid="stSelectbox"] [data-baseweb="select"] {
+/* Selectbox selected text */
+.stSelectbox [data-baseweb="select"],
+.stSelectbox [data-baseweb="select"] *,
+[data-testid="stSelectbox"] [role="combobox"],
+[data-testid="stSelectbox"] [role="combobox"] * {
+    font-size: 22px !important;
+    font-weight: 400 !important;
+}
+
+/* Dropdown selected value */
+[data-testid="stSelectbox"] [class*="singleValue"] {
     font-size: 22px !important;
 }
 
-[data-testid="stSelectbox"] [data-baseweb="select"] * {
-    font-size: 22px !important;
+/* Dropdown height */
+[data-testid="stSelectbox"] [data-baseweb="select"] > div {
+    min-height: 50px !important;
 }
 
 /* Dropdown options */
 [data-baseweb="popover"] * {
     font-size: 19px !important;
-}
-
-/* Captions */
-.stCaption,
-[data-testid="stCaptionContainer"] {
-    font-size: 16px !important;
-}
-/* Contract and Internet Type selected text */
-div[data-baseweb="select"] > div {
-    font-size: 22px !important;
-}
-
-div[data-baseweb="select"] div {
-    font-size: 22px !important;
-}
-
-div[data-baseweb="select"] span {
-    font-size: 22px !important;
-}
-
-/* Dropdown menu options */
-div[data-baseweb="popover"] div {
-    font-size: 19px !important;
-}
-
-/* Dropdown input height */
-div[data-baseweb="select"] {
-    min-height: 50px !important;
 }
 
 </style>
