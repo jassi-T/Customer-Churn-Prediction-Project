@@ -25,7 +25,7 @@ st.markdown("""
 
 [data-testid="stSidebar"] * {
     color: white !important;
-    font-size: 15px !important;
+    font-size: 20px !important;
 }
 
 /* Main container */
