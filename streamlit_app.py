@@ -102,8 +102,8 @@ try:
     m3.metric("Churn rate", f"{churn_rate:.1f}%")
     m4.metric("Test accuracy", f"{test_acc:.1%}")
 
-    overview_tab, analysis_tab, model_tab, predict_tab, data_tab = st.tabs(
-        ["📌 Overview","🔮 Predict churn", "📈 Customer analysis", "🤖 Model performance", "📌 Overview", "🗂️ Dataset"]
+    predict_tab, analysis_tab, model_tab, overview_tab, data_tab = st.tabs(
+        ["🔮 Predict churn", "📈 Customer analysis", "🤖 Model performance", "📌 Overview", "🗂️ Dataset"]
     )
 
     with overview_tab:
