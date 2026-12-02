@@ -103,7 +103,7 @@ try:
     m4.metric("Test accuracy", f"{test_acc:.1%}")
 
     overview_tab, analysis_tab, model_tab, predict_tab, data_tab = st.tabs(
-        ["📌 Overview", "📈 Customer analysis", "🤖 Model performance", "🔮 Predict churn", "🗂️ Dataset"]
+        ["📌 Overview","🔮 Predict churn", "📈 Customer analysis", "🤖 Model performance", "📌 Overview", "🗂️ Dataset"]
     )
 
     with overview_tab:
